@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Timer Dialog View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="TimerDialogVC" id="Y6W-OH-hqX" customClass="TimerDialogViewController" customModule="PregnancyMonitor" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="428" height="926"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wAR-Pt-ryA">
+                                <rect key="frame" x="64.333333333333343" y="324" width="299.33333333333326" height="278"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" alignment="top" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="9a6-Oh-pPp">
+                                        <rect key="frame" x="10" y="10" width="279.33333333333331" height="258"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Timer" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uXl-tQ-GAa">
+                                                <rect key="frame" x="0.0" y="0.0" width="80.333333333333329" height="28.333333333333332"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wrJ-zR-993">
+                                                <rect key="frame" x="0.0" y="38.333333333333314" width="279.33333333333331" height="28.333333333333329"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="00:30" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4po-QF-jD2">
+                                                        <rect key="frame" x="0.0" y="0.0" width="51" height="28.333333333333332"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZRS-PO-D61">
+                                                        <rect key="frame" x="61.000000000000014" y="0.0" width="51" height="28.333333333333332"/>
+                                                        <connections>
+                                                            <action selector="valueChanged:" destination="Y6W-OH-hqX" eventType="valueChanged" id="zfY-cv-eMe"/>
+                                                        </connections>
+                                                    </switch>
+                                                </subviews>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstItem="4po-QF-jD2" firstAttribute="leading" secondItem="wrJ-zR-993" secondAttribute="leading" id="DKA-dI-s7l"/>
+                                                    <constraint firstItem="ZRS-PO-D61" firstAttribute="leading" secondItem="4po-QF-jD2" secondAttribute="trailing" constant="10" id="bsn-qV-7X2"/>
+                                                    <constraint firstAttribute="bottom" secondItem="ZRS-PO-D61" secondAttribute="bottom" id="d4e-Ld-yCR"/>
+                                                    <constraint firstItem="4po-QF-jD2" firstAttribute="top" secondItem="wrJ-zR-993" secondAttribute="top" id="ge3-6c-ylU"/>
+                                                    <constraint firstAttribute="bottom" secondItem="4po-QF-jD2" secondAttribute="bottom" id="lFF-FP-p8A"/>
+                                                    <constraint firstItem="ZRS-PO-D61" firstAttribute="top" secondItem="wrJ-zR-993" secondAttribute="top" id="vQX-ZL-PRe"/>
+                                                </constraints>
+                                            </view>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Minuten auswählen" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ifP-q8-sca">
+                                                <rect key="frame" x="0.0" y="76.666666666666686" width="146.33333333333334" height="28.333333333333329"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="3DN-LD-oNo">
+                                                <rect key="frame" x="0.0" y="115" width="279.33333333333331" height="28"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" translatesAutoresizingMaskIntoConstraints="NO" id="obs-4o-H2e">
+                                                        <rect key="frame" x="0.0" y="0.0" width="66" height="28"/>
+                                                        <subviews>
+                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="J2p-w9-aVb">
+                                                                <rect key="frame" x="0.0" y="0.0" width="24" height="28"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                                <state key="normal" image="radio_button_unchecked"/>
+                                                                <state key="selected" image="radio_button_checked"/>
+                                                                <connections>
+                                                                    <action selector="touchBtn1:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="AZX-N5-ptV"/>
+                                                                </connections>
+                                                            </button>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="30'" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KxZ-At-ZDs">
+                                                                <rect key="frame" x="24" y="0.0" width="42" height="28"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" translatesAutoresizingMaskIntoConstraints="NO" id="0NV-qk-2nS">
+                                                        <rect key="frame" x="71.000000000000028" y="0.0" width="66.333333333333343" height="28"/>
+                                                        <subviews>
+                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uka-MT-d2Y">
+                                                                <rect key="frame" x="0.0" y="0.0" width="24" height="28"/>
+                                                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                                <state key="normal" image="radio_button_unchecked"/>
+                                                                <state key="selected" image="radio_button_checked"/>
+                                                                <connections>
+                                                                    <action selector="touchBtn2:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="t6h-U3-jDv"/>
+                                                                </connections>
+                                                            </button>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="60'" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KzK-Hc-V1H">
+                                                                <rect key="frame" x="24.000000000000004" y="0.0" width="42.333333333333343" height="28"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" translatesAutoresizingMaskIntoConstraints="NO" id="L4Q-hC-Dmh">
+                                                        <rect key="frame" x="142.33333333333331" y="0.0" width="66" height="28"/>
+                                                        <subviews>
+                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CSG-hA-OVk">
+                                                                <rect key="frame" x="0.0" y="0.0" width="24" height="28"/>
+                                                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                                <state key="normal" image="radio_button_unchecked"/>
+                                                                <state key="selected" image="radio_button_checked"/>
+                                                                <connections>
+                                                                    <action selector="touchBtn3:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="uRR-E1-Ts4"/>
+                                                                </connections>
+                                                            </button>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="90'" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JRc-J9-CFl">
+                                                                <rect key="frame" x="24" y="0.0" width="42" height="28"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" translatesAutoresizingMaskIntoConstraints="NO" id="55M-qw-MQM">
+                                                        <rect key="frame" x="213.33333333333337" y="0.0" width="66" height="28"/>
+                                                        <subviews>
+                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ekV-Li-1s7">
+                                                                <rect key="frame" x="0.0" y="0.0" width="20.333333333333332" height="28"/>
+                                                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                                <state key="normal" image="radio_button_unchecked"/>
+                                                                <state key="selected" image="radio_button_checked"/>
+                                                                <connections>
+                                                                    <action selector="touchBtn4:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="qvJ-zI-uUe"/>
+                                                                </connections>
+                                                            </button>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="120'" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UpY-ge-j2G">
+                                                                <rect key="frame" x="20.333333333333311" y="0.0" width="45.666666666666657" height="28"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Minuten eingeben" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YUH-XG-cMT">
+                                                <rect key="frame" x="0.0" y="153" width="136.66666666666666" height="28.333333333333343"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="60" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="AEN-K1-VL3">
+                                                <rect key="frame" x="0.0" y="191.33333333333337" width="279.33333333333331" height="28.333333333333343"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numberPad" returnKeyType="done"/>
+                                                <connections>
+                                                    <action selector="textFieldEditingChanged:" destination="Y6W-OH-hqX" eventType="editingChanged" id="gMb-bo-iok"/>
+                                                </connections>
+                                            </textField>
+                                            <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="1Un-mq-nKa">
+                                                <rect key="frame" x="0.0" y="229.66666666666663" width="279.33333333333331" height="28.333333333333314"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="v0m-nS-FAj">
+                                                        <rect key="frame" x="0.0" y="0.0" width="114.66666666666667" height="28.333333333333332"/>
+                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                        <state key="normal" title="Abbrechen"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title="Abbrechen"/>
+                                                        <connections>
+                                                            <action selector="cancel:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="ZoF-Hi-Y7P"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="NmB-ga-Zjg">
+                                                        <rect key="frame" x="164.66666666666669" y="0.0" width="114.66666666666669" height="28.333333333333332"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title="Bestätigen"/>
+                                                        <connections>
+                                                            <action selector="confirm:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="B3z-Yq-ohL"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="3DN-LD-oNo" firstAttribute="leading" secondItem="9a6-Oh-pPp" secondAttribute="leading" id="ESC-DY-d54"/>
+                                            <constraint firstItem="wrJ-zR-993" firstAttribute="leading" secondItem="9a6-Oh-pPp" secondAttribute="leading" id="XMR-Jd-yue"/>
+                                            <constraint firstAttribute="trailing" secondItem="1Un-mq-nKa" secondAttribute="trailing" id="ZTC-27-qTB"/>
+                                            <constraint firstAttribute="trailing" secondItem="3DN-LD-oNo" secondAttribute="trailing" id="gk8-E1-iOq"/>
+                                            <constraint firstAttribute="trailing" secondItem="wrJ-zR-993" secondAttribute="trailing" id="hbK-Rr-ywo"/>
+                                            <constraint firstItem="1Un-mq-nKa" firstAttribute="leading" secondItem="9a6-Oh-pPp" secondAttribute="leading" id="rwR-gF-kUH"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.95283609628677368" green="0.81970101594924927" blue="0.81294280290603638" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="9a6-Oh-pPp" firstAttribute="top" secondItem="wAR-Pt-ryA" secondAttribute="top" constant="10" id="YrG-uR-xb9"/>
+                                    <constraint firstAttribute="bottom" secondItem="9a6-Oh-pPp" secondAttribute="bottom" constant="10" id="fXa-6p-Gdb"/>
+                                    <constraint firstItem="AEN-K1-VL3" firstAttribute="width" secondItem="9a6-Oh-pPp" secondAttribute="width" id="grs-wo-51g"/>
+                                    <constraint firstItem="9a6-Oh-pPp" firstAttribute="leading" secondItem="wAR-Pt-ryA" secondAttribute="leading" constant="10" id="k2L-EK-e4d"/>
+                                    <constraint firstAttribute="trailing" secondItem="9a6-Oh-pPp" secondAttribute="trailing" constant="10" id="mPn-9b-uHj"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="wAR-Pt-ryA" firstAttribute="width" secondItem="5EZ-qb-Rvc" secondAttribute="width" multiplier="0.7" id="8d7-qR-Lus"/>
+                            <constraint firstItem="wAR-Pt-ryA" firstAttribute="centerY" secondItem="5EZ-qb-Rvc" secondAttribute="centerY" id="E0o-yt-M0v"/>
+                            <constraint firstItem="wAR-Pt-ryA" firstAttribute="height" secondItem="5EZ-qb-Rvc" secondAttribute="height" multiplier="0.3" id="K5H-kR-0n3"/>
+                            <constraint firstItem="wAR-Pt-ryA" firstAttribute="centerX" secondItem="5EZ-qb-Rvc" secondAttribute="centerX" id="eKj-7Z-vO4"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="btn1" destination="J2p-w9-aVb" id="bMB-aK-eff"/>
+                        <outlet property="btn2" destination="uka-MT-d2Y" id="gc3-Vw-bBq"/>
+                        <outlet property="btn3" destination="CSG-hA-OVk" id="X17-BE-cDh"/>
+                        <outlet property="btn4" destination="ekV-Li-1s7" id="Awu-Pz-wIF"/>
+                        <outlet property="inputedValueTF" destination="AEN-K1-VL3" id="GPA-hQ-EPT"/>
+                        <outlet property="timeValueLabel" destination="4po-QF-jD2" id="5ae-R6-2oC"/>
+                        <outlet property="timerSwitch" destination="ZRS-PO-D61" id="H1w-ZG-Pif"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="34.782608695652179" y="37.5"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="radio_button_checked" width="13" height="13"/>
+        <image name="radio_button_unchecked" width="13" height="13"/>
+    </resources>
+</document>

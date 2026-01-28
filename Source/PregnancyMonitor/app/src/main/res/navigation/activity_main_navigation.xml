@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main_navigation"
+    android:label="FragMainMenu"
+    app:startDestination="@+id/fragMainMenu">
+
+    <fragment
+        android:id="@+id/fragMainMenu"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragMainMenu"
+        android:label="FragMainMenu" >
+        <action
+            android:id="@+id/action_fragMainMenu_to_fragPregnancySelection"
+            app:destination="@id/fragPregnancySelection" />
+        <action
+            android:id="@+id/action_fragMainMenu_to_fragMusicPlayer"
+            app:destination="@id/fragMusicPlayer" />
+        <action
+            android:id="@+id/action_fragMainMenu_to_fragStoryAuthorList"
+            app:destination="@id/fragStoryAuthorList" />
+    </fragment>
+
+    <!--Pregnancy monitoring-->
+    <fragment
+        android:id="@+id/fragPregnancySelection"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragPregnancySelection"
+        android:label="frag_pregnancy_selection"
+        tools:layout="@layout/frag_pregnancy_selection">
+        <action
+            android:id="@+id/action_fragPregnancySelection_to_fragMainFunction"
+            app:destination="@id/fragMainFunction"/>
+    </fragment>
+    <fragment
+        android:id="@+id/fragMainFunction"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragMainFunction"
+        android:label="frag_main_function"
+        tools:layout="@layout/frag_main_function">
+        <argument
+            android:name="idSelectedPregnancy"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_fragMainFunction_to_fragGynecologistInfo"
+            app:destination="@id/fragGynecologistInfo" />
+        <action
+            android:id="@+id/action_fragMainFunction_to_fragBirthTerm"
+            app:destination="@id/fragBirthTerm" />
+        <action
+            android:id="@+id/action_fragMainFunction_to_fragDevelopment"
+            app:destination="@id/fragDevelopment" />
+        <action
+            android:id="@+id/action_fragMainFunction_to_fragPregnancyCourse"
+            app:destination="@id/fragPregnancyCourse" />
+        <action
+            android:id="@+id/action_fragMainFunction_to_fragAppointment"
+            app:destination="@id/fragAppointment" />
+        <action
+            android:id="@+id/action_fragMainFunction_to_fragBirth"
+            app:destination="@id/fragBirth" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragGynecologistInfo"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragGynecologistInfo"
+        android:label="frag_gynecologist"
+        tools:layout="@layout/frag_gynecologist">
+        <argument
+            android:name="idSelectedPregnancy"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragBirthTerm"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragBirthTerm"
+        android:label="frag_birth_term"
+        tools:layout="@layout/frag_birth_term">
+        <argument
+            android:name="idSelectedPregnancy"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragDevelopment"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragDevelopment"
+        android:label="frag_development"
+        tools:layout="@layout/frag_development">
+        <argument
+            android:name="idSelectedPregnancy"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragPregnancyCourse"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragPregnancyCourse"
+        android:label="frag_pregnancy_course"
+        tools:layout="@layout/frag_pregnancy_course"/>
+    <fragment
+        android:id="@+id/fragAppointment"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragAppointment"
+        android:label="frag_appointment"
+        tools:layout="@layout/frag_appointment" >
+        <argument
+            android:name="idSelectedPregnancy"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragBirth"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragBirth"
+        android:label="frag_birth"
+        tools:layout="@layout/frag_birth">
+        <argument
+            android:name="idSelectedPregnancy"
+            app:argType="integer" />
+    </fragment>
+    <!--Pregnancy monitoring-->
+
+    <!--Story-->
+    <fragment
+        android:id="@+id/fragStoryAuthorList"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragStoryAuthorList"
+        android:label="FragStoryAuthorList" >
+        <action
+            android:id="@+id/action_fragStoryAuthorList_to_fragStoryList"
+            app:destination="@id/fragStoryList" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragStoryList"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragStoryList"
+        android:label="FragStoryList" >
+        <action
+            android:id="@+id/action_fragStoryList_to_fragDetailStory"
+            app:destination="@id/fragDetailStory" />
+        <argument
+            android:name="storyFileName"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragDetailStory"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragDetailStory"
+        android:label="FragDetailStory" >
+        <argument
+            android:name="story"
+            app:argType="com.thfamily18.pregnancymonitor.data.model.Story" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragMusicPlayer"
+        android:name="com.thfamily18.pregnancymonitor.ui.fragments.FragMusicPlayer"
+        android:label="FragMusicPlayer" />
+    <!--Story-->
+</navigation>

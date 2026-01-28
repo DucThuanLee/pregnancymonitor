@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <import type="java.util.Calendar" />
+
+        <variable
+            name="onClickListener"
+            type="android.view.View.OnClickListener" />
+
+        <variable
+            name="isShowCalculateBirthTerm"
+            type="androidx.databinding.ObservableBoolean" />
+
+        <variable
+            name="isShowInformation"
+            type="androidx.databinding.ObservableBoolean" />
+
+        <variable
+            name="birthTerm"
+            type="com.thfamily18.pregnancymonitor.data.db.entities.BirthTerm" />
+
+        <variable
+            name="birthTermExrtraInfo"
+            type="com.thfamily18.pregnancymonitor.data.model.BirthTermExtraInformation" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="@dimen/margin_padding_normal_double">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cv1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    app:cardCornerRadius="@dimen/margin_padding_normal"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="@dimen/margin_padding_normal">
+
+                        <TextView
+                            android:id="@+id/tvBirthTerm"
+                            style="@style/TextViewCommonBold"
+                            android:text="@string/function_birth_term"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/tvValueDate"
+                            style="@style/TextViewCommon"
+                            android:layout_marginEnd="@dimen/margin_padding_normal_double"
+                            android:text="@{birthTerm.birthTerm == null ? (Calendar.getInstance().get(Calendar.DAY_OF_MONTH) + @string/txt_dot + (Calendar.getInstance().get(Calendar.MONTH) + 1) + @string/txt_dot +  Calendar.getInstance().get(Calendar.YEAR)) : birthTerm.birthTerm}"
+                            app:layout_constraintBottom_toBottomOf="@id/ivDate"
+                            app:layout_constraintEnd_toStartOf="@id/ivDate"
+                            app:layout_constraintTop_toTopOf="@id/ivDate" />
+
+                        <ImageView
+                            android:id="@+id/ivDate"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="@string/app_name"
+                            android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/tvBirthTerm"
+                            app:srcCompat="@drawable/ic_date_range_black_48dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"/>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cv2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_padding_normal"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    app:cardCornerRadius="@dimen/margin_padding_normal"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/cv1">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/margin_padding_normal">
+
+                        <TextView
+                            android:id="@+id/tvCalculateBirthTerm"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:customDrawableStart="@{isShowCalculateBirthTerm}"
+                            android:gravity="center_vertical"
+                            android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                            android:text="@string/txt_calculate_birth_term"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_calculate_birth_term"
+                            android:textStyle="bold" /> <!--android:drawableStart="@{isShowCalculateBirthTerm.get() ? @drawable/ic_expand_less_black_48dp : @drawable/ic_expand_more_black_48dp}"-->
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/clCalculateBirthTerm"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/margin_padding_normal_double"
+                            android:visibility="@{isShowCalculateBirthTerm.get() ? View.VISIBLE : View.GONE}">
+
+                            <TextView
+                                android:id="@+id/tvLastPeriod"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/txt_last_period"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/font_size_txt_last_period"
+                                android:textStyle="bold|italic"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <TextView
+                                android:id="@+id/tvValueLastPeriodDate"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/margin_padding_normal_double"
+                                android:text="@{birthTerm.lastPeriod == null ? (Calendar.getInstance().get(Calendar.DAY_OF_MONTH) + @string/txt_dot + (Calendar.getInstance().get(Calendar.MONTH) + 1) + @string/txt_dot +  Calendar.getInstance().get(Calendar.YEAR)) : birthTerm.lastPeriod}"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/font_size_txt_last_period"
+                                android:textStyle="italic"
+                                app:layout_constraintBottom_toBottomOf="@id/ivLastPeriodDate"
+                                app:layout_constraintEnd_toStartOf="@id/ivLastPeriodDate"
+                                app:layout_constraintTop_toTopOf="@id/ivLastPeriodDate" />
+
+                            <ImageView
+                                android:id="@+id/ivLastPeriodDate"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:contentDescription="@string/app_name"
+                                android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/tvLastPeriod"
+                                app:srcCompat="@drawable/ic_date_range_black_36dp"
+                                android:background="?attr/selectableItemBackgroundBorderless"/>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_padding_normal"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    app:cardCornerRadius="@dimen/margin_padding_normal"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/cv2">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/margin_padding_normal" >
+
+                        <TextView
+                            android:id="@+id/tvInformation"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:customDrawableStart="@{isShowInformation}"
+                            android:gravity="center_vertical"
+                            android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                            android:text="@string/txt_information"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_calculate_birth_term"
+                            android:textStyle="bold" /> <!--android:drawableStart="@{isShowInformation.get() ? @drawable/ic_expand_less_black_48dp : @drawable/ic_expand_more_black_48dp}"-->
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            app:customVisibility="@{isShowInformation}">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:text="@string/txt_predict_birth_term"
+                                android:textSize="@dimen/font_size_text_title_inside_information"/>
+
+                            <TextView
+                                android:id="@+id/tvValuePredictBirthday"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:text="@{birthTermExrtraInfo.birthTermRangePredict}"
+                                android:textColor="@android:color/holo_green_light"
+                                android:textSize="@dimen/font_size_txt_common"/>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/margin_padding_normal"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.6"
+                                    android:text="@string/txt_trimester"
+                                    android:textSize="@dimen/font_size_text_title_inside_information"/>
+
+                                <TextView
+                                    android:id="@+id/tvValueTrimester"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.4"
+                                    android:text="@{String.valueOf(birthTermExrtraInfo.trimester + @string/txt_number_of_trimester)}"
+                                    android:textColor="@android:color/holo_red_light"
+                                    android:textSize="@dimen/font_size_text_value_inside_information"
+                                    android:textStyle="bold"/>
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/margin_padding_normal"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.6"
+                                    android:text="@string/txt_month_of_pregnancy"
+                                    android:textSize="@dimen/font_size_text_title_inside_information"/>
+
+                                <TextView
+                                    android:id="@+id/tvValueMonthOfPregnancy"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.4"
+                                    android:text="@{String.valueOf(birthTermExrtraInfo.monthOfPregnancy + @string/txt_number_of_month)}"
+                                    android:textColor="@android:color/holo_red_light"
+                                    android:textSize="@dimen/font_size_text_value_inside_information"
+                                    android:textStyle="bold"/>
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/margin_padding_normal"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.6"
+                                    android:text="@string/txt_week_of_pregnancy"
+                                    android:textSize="@dimen/font_size_text_title_inside_information"/>
+
+                                <TextView
+                                    android:id="@+id/tvValueWeekOfPregnancy"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.4"
+                                    android:text="@{String.valueOf(birthTermExrtraInfo.weekOfPregnancy + @string/txt_number_of_week)}"
+                                    android:textColor="@android:color/holo_red_light"
+                                    android:textSize="@dimen/font_size_text_value_inside_information"
+                                    android:textStyle="bold"/>
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/margin_padding_normal"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.6"
+                                    android:text="@string/txt_pregnancy_time"
+                                    android:textSize="@dimen/font_size_text_title_inside_information"/>
+
+                                <TextView
+                                    android:id="@+id/tvValuePregnancyTime"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.4"
+                                    android:text="@{birthTermExrtraInfo.pregnancyTime}"
+                                    android:textColor="@android:color/holo_red_light"
+                                    android:textSize="@dimen/font_size_text_value_inside_information"
+                                    android:textStyle="bold"/>
+                            </LinearLayout>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:text="@{String.format(@string/txt_number_of_day_to_birth_term, birthTermExrtraInfo.distanceCurrentToBirthTerm)}"
+                                android:textSize="@dimen/font_size_text_title_inside_information"
+                                android:layout_marginTop="@dimen/margin_padding_normal"
+                                android:textStyle="bold"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <include layout="@layout/admod_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/includeBanner" />
+    </LinearLayout>
+
+</layout>

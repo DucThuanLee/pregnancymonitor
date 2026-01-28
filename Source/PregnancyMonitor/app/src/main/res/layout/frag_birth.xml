@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="onClickListener"
+            type="android.view.View.OnClickListener" />
+
+        <variable
+            name="birth"
+            type="com.thfamily18.pregnancymonitor.data.db.entities.Birth" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_padding_normal_double">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    android:layout_marginTop="@dimen/margin_padding_normal"
+                    app:cardCornerRadius="@dimen/margin_padding_normal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/margin_padding_normal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.4"
+                            android:text="@string/txt_birth_name"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_common"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.6"
+                            android:background="@android:color/white"
+                            android:padding="@dimen/margin_padding_normal">
+
+                            <EditText
+                                android:id="@+id/edtName"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@android:color/transparent"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/font_size_txt_common"
+                                android:maxLines="1"
+                                android:text="@{birth.name}"
+                                android:layout_marginStart="@dimen/margin_padding_normal"
+                                app:selection="@{birth.name}"
+                                android:inputType="text"
+                                android:imeOptions="actionNext"/>
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_padding_normal"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    app:cardCornerRadius="@dimen/margin_padding_normal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/margin_padding_normal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.4"
+                            android:text="@string/txt_birth_date"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_common"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.6"
+                            android:background="@android:color/white">
+
+                            <TextView
+                                android:id="@+id/tvValueDate"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_toStartOf="@id/ivDate"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/font_size_txt_common"
+                                android:text="@{birth.date}"
+                                android:layout_marginStart="@dimen/margin_padding_normal"/>
+
+                            <ImageView
+                                android:id="@+id/ivDate"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:contentDescription="@string/app_name"
+                                android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                                android:scaleType="center"
+                                app:srcCompat="@drawable/ic_date_range_black_48dp"
+                                android:background="?attr/selectableItemBackgroundBorderless"/>
+                        </RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_padding_normal"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    app:cardCornerRadius="@dimen/margin_padding_normal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/margin_padding_normal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.4"
+                            android:text="@string/txt_birth_time"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_common"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.6"
+                            android:background="@android:color/white">
+
+                            <TextView
+                                android:id="@+id/tvValueTime"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_toStartOf="@id/ivTime"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/font_size_txt_common"
+                                android:text="@{birth.time}"
+                                android:layout_marginStart="@dimen/margin_padding_normal"/>
+
+                            <ImageView
+                                android:id="@+id/ivTime"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:contentDescription="@string/app_name"
+                                android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                                android:scaleType="center"
+                                app:srcCompat="@drawable/ic_access_time_black_48dp"
+                                android:background="?attr/selectableItemBackgroundBorderless"/>
+                        </RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_padding_normal"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    app:cardCornerRadius="@dimen/margin_padding_normal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/margin_padding_normal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.4"
+                            android:text="@string/txt_birth_size"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_common"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.6"
+                            android:background="@android:color/white"
+                            android:padding="@dimen/margin_padding_normal">
+
+                            <EditText
+                                android:id="@+id/tvValueSize"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_toStartOf="@id/tvUnitCm"
+                                android:background="@android:color/transparent"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/font_size_txt_common"
+                                android:maxLines="1"
+                                android:maxLength="4"
+                                android:inputType="number"
+                                android:text="@{birth.size != 0 ? String.valueOf(birth.size) : @string/txt_empty}"
+                                android:layout_marginStart="@dimen/margin_padding_normal"/>
+
+                            <TextView
+                                android:id="@+id/tvUnitCm"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:text="@string/txt_unit_cm"
+                                android:textSize="@dimen/font_size_txt_common"
+                                android:textColor="@android:color/black"/>
+                        </RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_padding_normal"
+                    app:cardBackgroundColor="@color/colorBgCommon"
+                    app:cardCornerRadius="@dimen/margin_padding_normal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/margin_padding_normal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.4"
+                            android:text="@string/txt_birth_weight"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_common"
+                            android:textStyle="bold" />
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="0.6"
+                            android:background="@android:color/white"
+                            android:padding="@dimen/margin_padding_normal">
+
+                            <EditText
+                                android:id="@+id/tvValueWeight"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_toStartOf="@id/tvUnitGam"
+                                android:background="@android:color/transparent"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/font_size_txt_common"
+                                android:maxLines="1"
+                                android:maxLength="4"
+                                android:inputType="number"
+                                android:text="@{birth.weight != 0 ? String.valueOf(birth.weight) : @string/txt_empty}"
+                                android:layout_marginStart="@dimen/margin_padding_normal"/>
+
+                            <TextView
+                                android:id="@+id/tvUnitGam"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:text="@string/txt_unit_gam"
+                                android:textSize="@dimen/font_size_txt_common"
+                                android:textColor="@android:color/black"/>
+                        </RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <Button
+                    style="@style/ButtonNormal"
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_save"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/margin_padding_normal_double"
+                    android:padding="@dimen/margin_padding_normal"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}"/>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <include layout="@layout/admod_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/includeBanner"/>
+    </LinearLayout>
+</layout>

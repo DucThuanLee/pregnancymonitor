@@ -1,0 +1,51 @@
+/* 
+  Localizable.strings
+  PregnancyMonitor
+
+  Created by PRDCV on 5/27/19.
+  Copyright © 2019 THFamily. All rights reserved.
+*/
+
+// start-dialog
+// title
+"title_error" = "Fehler";
+"title_delete" = "Löschen";
+"title_edit" = "Ändern";
+// message
+"dialog_msg_delete_pregnancy_confirmation" = "Möchten Sie diese Schwangerschaft löschen?";
+"dialog_msg_over_registered_pregnancy_max" = "angemeldet Schwangerschaft ist voll";
+"dialog_msg_edit_pregnancy_confirmation" = "Möchten Sie diese Schwangerschaft ändern?";
+"dialog_msg_edit_pregnancy" = "Schwangerschaft ändern";
+"dialog_msg_error_saving_gynecologist_info" = "Es gibt Fehler in Daten. Geben Sie bitte noch einmal ein";
+"dialog_msg_error_no_birth_term" = "Bitte geben Sie zuerst den Entbindungstermin ein";
+"dialog_msg_error_input_birth_term" = "Der Entbindungstermin darf nicht in der Vergangenheit liegen";
+"dialog_msg_error_input_birth_term_far_in_the_future" = "Der Entbindungstermin liegt zu weit in der Zukunft";
+"dialog_msg_error_input_last_period" = "Die letzte Periode darf nicht in der Zukunft liegen";
+"dialog_msg_date" = "Datum";
+"dialog_msg_error_no_birth_term" = "Bitte geben Sie zuerst den Entbindungstermin ein";
+"dialog_msg_error_input_appointment_date_in_the_past" = "Der Termin darf nicht in der Vergangenheit liegen";
+"dialog_msg_error_input_appointment_date_invalid" = "Der Termin musst zwischen 04:00 AM und 22:00 PM liegen";
+"dialog_msg_error_input_appointment_duplicate" = "Dieser Termin wurde schon registiert";
+"dialog_msg_error_input_appointment_duplicate" = "Dieser Termin wurde schon registiert";
+"dialog_msg_error_screen_unavailable" = "Der Bildschirm ist nicht verfügbar";
+"dialog_msg_delete_appointment" = "Möchten Sie diesen Termin löschen?";
+// end-dialog
+
+"txt_pregnancy_time_value" = "%d Wochen %d Tage";
+"txt_pregnancy_in_woche" = "Ihr Baby in der %d. Woche";
+"txt_length" = "Länge:     %.2f (cm)";
+"txt_weight" = "Gewicht:     %.2f (g)";
+"txt_extra_info_number_of_day_to_pregnancy" = "Noch %d Tage bis zum Entbindungstermin";
+"txt_extra_info_trimester_value" = "%d. Trimester";
+"txt_extra_info_month_value" = "%d. Monat";
+"txt_extra_info_week_value" = "%d. Woche";
+"txt_attention" = "Achtung";
+"txt_remind_appointment" = "Sie haben heute um %@ Uhr einen Termin bei Frauenarzt";
+// button
+"btn_ok" = "OK";
+"btn_confirm" = "Bestätigen";
+"btn_cancel" = "Abbrechen";
+"btn_delete" = "Löschen";
+"btn_edit" = "Ändern";
+"btn_save" = "Speichern";
+// button

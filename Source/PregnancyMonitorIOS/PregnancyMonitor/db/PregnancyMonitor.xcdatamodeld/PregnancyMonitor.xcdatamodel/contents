@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="20086" systemVersion="21G83" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="Appointment" representedClassName="Appointment" syncable="YES" codeGenerationType="class">
+        <attribute name="date" optional="YES" attributeType="String"/>
+        <attribute name="time" optional="YES" attributeType="String"/>
+        <relationship name="pregnancy" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Pregnancy" inverseName="appointment" inverseEntity="Pregnancy"/>
+    </entity>
+    <entity name="Birth" representedClassName="Birth" syncable="YES" codeGenerationType="class">
+        <attribute name="date" optional="YES" attributeType="String"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="size" optional="YES" attributeType="String"/>
+        <attribute name="time" optional="YES" attributeType="String"/>
+        <attribute name="weight" optional="YES" attributeType="String"/>
+        <relationship name="pregnancy" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Pregnancy" inverseName="birth" inverseEntity="Pregnancy"/>
+    </entity>
+    <entity name="BirthTerm" representedClassName="BirthTerm" syncable="YES" codeGenerationType="class">
+        <attribute name="birthTerm" optional="YES" attributeType="String"/>
+        <attribute name="lastPeriod" optional="YES" attributeType="String"/>
+        <relationship name="pregnancy" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Pregnancy" inverseName="birthterm" inverseEntity="Pregnancy"/>
+    </entity>
+    <entity name="Development" representedClassName="Development" syncable="YES" codeGenerationType="class">
+        <attribute name="content" optional="YES" attributeType="String"/>
+        <attribute name="length" optional="YES" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="week_number" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="weight" optional="YES" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="Gynecologist" representedClassName="Gynecologist" syncable="YES" codeGenerationType="class">
+        <attribute name="address" optional="YES" attributeType="String"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <relationship name="pregnancy" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Pregnancy" inverseName="gynecologist" inverseEntity="Pregnancy"/>
+    </entity>
+    <entity name="Pregnancy" representedClassName="Pregnancy" syncable="YES" codeGenerationType="class">
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <relationship name="appointment" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="Appointment" inverseName="pregnancy" inverseEntity="Appointment"/>
+        <relationship name="birth" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Birth" inverseName="pregnancy" inverseEntity="Birth"/>
+        <relationship name="birthterm" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="BirthTerm" inverseName="pregnancy" inverseEntity="BirthTerm"/>
+        <relationship name="gynecologist" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="Gynecologist" inverseName="pregnancy" inverseEntity="Gynecologist"/>
+    </entity>
+    <elements>
+        <element name="Appointment" positionX="190.4375" positionY="-128.8828125" width="128" height="90"/>
+        <element name="Birth" positionX="-379.16796875" positionY="93.2578125" width="128" height="133"/>
+        <element name="BirthTerm" positionX="6.2421875" positionY="148.44140625" width="128" height="88"/>
+        <element name="Development" positionX="285.0703125" positionY="122.10546875" width="128" height="105"/>
+        <element name="Gynecologist" positionX="349.09375" positionY="-26.421875" width="128" height="88"/>
+        <element name="Pregnancy" positionX="37.34375" positionY="-26.96875" width="128" height="118"/>
+    </elements>
+</model>

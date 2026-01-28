@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">Schwangerschaft : Mutter und Kind</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="title_common">Ich bin\nSchwanger</string>
+    <string name="txt_pregnancy">.Schwangerschaft</string>
+
+    <string name="btn_add">+</string>
+
+    <!--Main menu-->
+    <string name="item_pregnancy">Schwanger</string>
+    <string name="item_music">Musik</string>
+    <string name="item_story">Geschichte</string>
+    <!--Main menu-->
+    <!--function-->
+    <string name="function_gynecologist">Frauenarzt</string>
+    <string name="function_birth_term">Entbindungstermin</string>
+    <string name="function_development">Entwicklung</string>
+    <string name="function_pregnancy_course">Schwangerschaftsverlauf</string>
+    <string name="function_appointment">Meine Termine</string>
+    <string name="function_birth">Geburt</string>
+    <!--function-->
+
+    <!-- Gynecologist screen-->
+    <string name="txt_name">Name</string>
+    <string name="txt_address">Adresse</string>
+    <string name="btn_save">Speichern</string>
+    <!-- Gynecologist screen-->
+
+    <!--Birth term screen-->
+    <string name="txt_calculate_birth_term">Entbindungstermin berechnen</string>
+    <string name="txt_last_period">1. Tag der letzten Periode</string>
+    <string name="txt_information">Information</string>
+    <string name="txt_dot">.</string>
+    <string name="txt_predict_birth_term">Der Geburtstag Ihres Kindes wird sehr wahrscheinlich innerhalb dieses Zeitraums liegen:</string>
+    <string name="txt_trimester">Trimester</string>
+    <string name="txt_month_of_pregnancy">Schwangerschaftsmonat</string>
+    <string name="txt_week_of_pregnancy">Schwangerschaftswoche</string>
+    <string name="txt_pregnancy_time">Schwanger seit</string>
+    <string name="txt_number_of_week">. Woche</string>
+    <string name="txt_pregnancy_time_value">%1$d Wochen %2$d Tage</string>
+    <string name="txt_number_of_month">. Monat</string>
+    <string name="txt_number_of_trimester">. Trimester</string>
+    <string name="txt_number_of_day_to_birth_term">Noch %1$d Tage bis zum Entbindungstermin</string>
+    <!--Birth term screen-->
+
+    <!--Development screen-->
+    <string name="txt_pregnancy_in_woche">Ihr Baby in der %1$d. Woche</string>
+    <string name="txt_length">Länge:     %1$.2f (cm)</string>
+    <string name="txt_weight">Gewicht:     %1$.2f (g)</string>
+    <!--Development screen-->
+
+    <!--Birth information screen-->
+    <string name="txt_birth_name">Name</string>
+    <string name="txt_birth_date">Datum</string>
+    <string name="txt_birth_time">Uhrzeit</string>
+    <string name="txt_birth_size">Größe</string>
+    <string name="txt_birth_weight">Gewicht</string>
+    <string name="txt_unit_cm">cm</string>
+    <string name="txt_unit_gam">g</string>
+    <string name="txt_dash">:</string>
+    <!--Birth information screen-->
+
+    <!--Appointment screen-->
+    <string name="txt_column_number">Nr.</string>
+    <string name="txt_column_day">Tag</string>
+    <string name="txt_column_time">Uhr</string>
+    <string name="btn_add_appointment">+ weitere Termine</string>
+    <string name="txt_remind_appointment">Sie haben heute um %1$s Uhr einen Termin bei Frauenarzt</string>
+    <!--Appointment screen-->
+
+    <!--Music player screen-->
+    <string name="default_time_value">0:00</string>
+    <!--Music player screen-->
+
+    <!--Dialog-->
+    <string name="btn_ok">OK</string>
+    <string name="btn_confirm">Bestätigen</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="btn_delete">Löschen</string>
+    <string name="btn_edit">Ändern</string>
+    <string name="dialog_title_error_common">Fehler</string>
+    <string name="dialog_msg_over_registered_pregnancy_max">angemeldet Schwangerschaft ist voll</string>
+    <string name="dialog_msg_error_saving_gynecologist_info">Es gibt Fehler in Daten. Geben Sie bitte noch einmal ein</string>
+    <string name="dialog_msg_error_no_birth_term">Bitte geben Sie zuerst den Entbindungstermin ein</string>
+    <string name="dialog_msg_error_input_birth_term">Der Entbindungstermin darf nicht in der Vergangenheit liegen</string>
+    <string name="dialog_msg_error_input_birth_term_far_in_the_future">Der Entbindungstermin liegt zu weit in der Zukunft</string>
+    <string name="dialog_msg_error_input_last_period">Die letzte Periode darf nicht in der Zukunft liegen</string>
+    <string name="dialog_msg_error_input_last_period_far_in_the_past">Die letzte Periode liegt zu weit in der Vergangenheit</string>
+    <string name="dialog_msg_error_input_size">Die Größe musst ungleich 0 sein</string>
+    <string name="dialog_msg_error_input_weight">Die Länge musst ungleich 0 sein</string>
+    <string name="dialog_msg_error_input_appointment_date_in_the_past">Der Termin darf nicht in der Vergangenheit liegen</string>
+    <string name="dialog_msg_error_input_appointment_date_invalid">Der Termin musst zwischen 04:00 AM und 22:00 PM liegen</string>
+    <string name="dialog_msg_error_input_appointment_duplicate">Dieser Termin wurde schon registiert</string>
+    <string name="dialog_msg_date">date</string>
+    <string name="dialog_msg_time">time</string>
+    <string name="dialog_title_delete_commen">Löschen</string>
+    <string name="dialog_msg_delete_pregnancy_confirmation">Möchten Sie diese Schwangerschaft löschen?</string>
+    <string name="dialog_msg_delete_appointment">Möchten Sie diesen Termin löschen?</string>
+    <string name="dialog_title_edit_commen">Ändern</string>
+    <string name="dialog_msg_edit_pregnancy_confirmation">Möchten Sie diese Schwangerschaft ändern?</string>
+    <string name="dialog_msg_edit_pregnancy">ändern</string>
+    <string name="dialog_title_msg_timer">Timer</string>
+    <!--Dialog-->
+    <string name="txt_empty"> </string>
+
+    <!--Appointment service-->
+    <string name="txt_attention">Achtung</string>
+    <string name="chanel_id">AppointmentAlarmServiceChanelId</string>
+    <string name="chanel_name">AppointmentAlarmService</string>
+    <string name="chanel_description">Dieser Service erinnert an die Termine</string>
+    <!--Appointment service-->
+
+    <!--Music player service-->
+    <string name="chanel_id_music_player">MusicPlayerServiceChanelId</string>
+    <string name="chanel_name_music_player">MusicPlayerService</string>
+    <string name="chanel_description_music_player">Music spielen</string>
+    <!--Music player service-->
+
+    <!--admod-->
+    <string name="admod_app_id">ca-app-pub-1651193077094179~6259976504</string>
+    <string name="admod_app_id_banner">ca-app-pub-1651193077094179/9983599093</string>
+    <string name="admod_app_id_interstitial">ca-app-pub-1651193077094179/6350162763</string>
+
+    <!--id test-->
+    <!--<string name="admod_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admod_app_id_banner">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admod_app_id_interstitial">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--admod-->
+
+    <!--Timer-->
+    <string name="timer_format_remain_time">%1$s\'</string>
+    <string name="timer_format_remain_time_less_than_1min">&lt; 00:01\' </string>
+
+    <!--Story screen-->
+    <string-array name="story_authors">
+        <item>Grimms Märchen 1</item>
+        <item>Grimms Märchen 2</item>
+        <item>Hans Christian Andersen</item>
+        <item>Ludwig Bechstein</item>
+        <item>Johann Wilhelm Wolf</item>
+    </string-array>
+    <!--Story screen-->
+</resources>

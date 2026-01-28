@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <data>
+
+        <variable
+            name="onItemClick"
+            type="com.thfamily18.pregnancymonitor.ui.adapters.AppointmentAdapter.OnItemClickListener" />
+
+        <variable
+            name="appointment"
+            type="com.thfamily18.pregnancymonitor.data.db.entities.Appointment" />
+
+    </data>
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_table"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvColumnNumber"
+            style="@style/TvColumn"
+            android:layout_weight="0.5"
+            android:gravity="center"
+            android:onLongClick="@{(v) -> onItemClick.onLongClick(v, appointment)}"
+            android:text="@{String.valueOf(appointment.positionInList)}" />
+
+        <View style="@style/TableLineHorizontal" />
+
+        <TextView
+            android:id="@+id/tvColumnDay"
+            style="@style/TvColumn"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:onClick="@{(v) -> onItemClick.onDateClick(v, appointment)}"
+            android:onLongClick="@{(v) -> onItemClick.onLongClick(v, appointment)}"
+            android:text="@{appointment.date}" />
+
+        <View style="@style/TableLineHorizontal" />
+
+        <TextView
+            android:id="@+id/tvColumnTime"
+            style="@style/TvColumn"
+            android:layout_weight="0.5"
+            android:gravity="center"
+            android:onClick="@{(v) -> onItemClick.onTimeClick(v, appointment)}"
+            android:onLongClick="@{(v) -> onItemClick.onLongClick(v, appointment)}"
+            android:text="@{appointment.time}" />
+    </LinearLayout>
+</layout>

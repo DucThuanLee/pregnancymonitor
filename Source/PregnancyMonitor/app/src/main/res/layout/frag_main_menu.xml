@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="onClickListener"
+            type="android.view.View.OnClickListener" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <ImageView
+            android:id="@+id/cvPregnanycMonitor"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/height_btn_main_menu"
+            android:layout_marginBottom="@dimen/margin_padding_normal_double"
+            android:adjustViewBounds="true"
+            android:background="@drawable/shape_btn_main_menu"
+            android:contentDescription="@string/app_name"
+            android:foreground="?attr/selectableItemBackground"
+            android:onClick="@{(v) -> onClickListener.onClick(v)}"
+            android:src="@drawable/ic_bgr_pregnancy"
+            app:layout_constraintBottom_toTopOf="@id/cvMusic"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintWidth_percent="0.5" />
+
+        <!--       <androidx.cardview.widget.CardView
+                   android:id="@+id/cvPregnanycMonitor"
+                   android:layout_width="0dp"
+                   android:layout_height="wrap_content"
+                   app:layout_constraintEnd_toEndOf="parent"
+                   app:layout_constraintStart_toStartOf="parent"
+                   app:layout_constraintWidth_percent="0.5"
+                   app:layout_constraintBottom_toTopOf="@id/cvMusic"
+                   android:layout_marginBottom="@dimen/margin_padding_normal_double"
+                   android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                   android:foreground="?attr/selectableItemBackground"
+                   app:cardBackgroundColor="@color/colorBgMenuPregnancy"
+                   app:cardCornerRadius="@dimen/margin_padding_normal_double">
+
+                   <LinearLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:layout_margin="@dimen/margin_padding_normal"
+                       android:gravity="center"
+                       android:orientation="vertical">
+
+                       <ImageView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:layout_marginBottom="@dimen/margin_padding_normal"
+                           app:srcCompat="@drawable/ic_pregnant_woman_black_48dp"
+                           android:contentDescription="@string/app_name"/>
+
+                       <TextView
+                           android:layout_width="wrap_content"
+                           android:layout_height="wrap_content"
+                           android:text="@string/item_pregnancy"
+                           android:textColor="@android:color/black"
+                           android:textSize="@dimen/font_size_txt_common"/>
+                   </LinearLayout>
+               </androidx.cardview.widget.CardView>
+       -->
+        <!--        <androidx.cardview.widget.CardView
+                    android:id="@+id/cvMusic"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.5"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_percent="0.5"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}"
+                    android:foreground="?attr/selectableItemBackground"
+                    app:cardBackgroundColor="@color/colorBgMenuMusic"
+                    app:cardCornerRadius="@dimen/margin_padding_normal_double">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/margin_padding_normal"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/margin_padding_normal"
+                            app:srcCompat="@drawable/ic_music_note_black_48dp"
+                            android:contentDescription="@string/app_name"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/item_music"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/font_size_txt_common"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>-->
+
+
+        <ImageView
+            android:id="@+id/cvMusic"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/height_btn_main_menu"
+            android:adjustViewBounds="true"
+            android:background="@drawable/shape_btn_main_menu"
+            android:contentDescription="@string/app_name"
+            android:foreground="?attr/selectableItemBackground"
+            android:onClick="@{(v) -> onClickListener.onClick(v)}"
+            android:src="@drawable/ic_bgr_music"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.5" />
+
+        <ImageView
+            android:id="@+id/cvStory"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/height_btn_main_menu"
+            android:layout_marginTop="@dimen/margin_padding_normal_double"
+            android:adjustViewBounds="true"
+            android:background="@drawable/shape_btn_main_menu"
+            android:contentDescription="@string/app_name"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:onClick="@{(v) -> onClickListener.onClick(v)}"
+            android:src="@drawable/ic_bgr_story"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cvMusic"
+            app:layout_constraintWidth_percent="0.5" />
+
+        <!-- <androidx.cardview.widget.CardView
+             android:id="@+id/cvStory"
+             android:layout_width="0dp"
+             android:layout_height="wrap_content"
+             app:layout_constraintEnd_toEndOf="parent"
+             app:layout_constraintStart_toStartOf="parent"
+             app:layout_constraintWidth_percent="0.5"
+             app:layout_constraintTop_toBottomOf="@id/cvMusic"
+             android:layout_marginTop="@dimen/margin_padding_normal_double"
+             android:onClick="@{(v) -> onClickListener.onClick(v)}"
+             android:foreground="?android:attr/selectableItemBackground"
+             app:cardBackgroundColor="@color/colorBgMenuStory"
+             app:cardCornerRadius="@dimen/margin_padding_normal_double">
+
+             <LinearLayout
+                 android:layout_width="match_parent"
+                 android:layout_height="wrap_content"
+                 android:layout_margin="@dimen/margin_padding_normal"
+                 android:gravity="center"
+                 android:orientation="vertical">
+
+                 <ImageView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:layout_marginBottom="@dimen/margin_padding_normal"
+                     app:srcCompat="@drawable/ic_book_black_48dp"
+                     android:contentDescription="@string/app_name"/>
+
+                 <TextView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:text="@string/item_story"
+                     android:textColor="@android:color/black"
+                     android:textSize="@dimen/font_size_txt_common"/>
+             </LinearLayout>
+         </androidx.cardview.widget.CardView>-->
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

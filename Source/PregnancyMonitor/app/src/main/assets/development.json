@@ -1,0 +1,242 @@
+[
+    {
+      "week": 1,
+      "development": "In der 1. Schwangerschaftswoche bist du eigentlich noch nicht schwanger, sondern erlebst den ganz normalen Zyklus. Deine Schwangerschaft beginnt mit der letzten Menstruation.",
+      "length": 0,
+      "weight": 0
+    },
+    {
+      "week": 2,
+      "development": "In dieser Woche findet erst dein Eisprung statt.Du bist also noch gar nicht „richtig“ schwanger.",
+      "length": 0,
+      "weight": 0
+    },
+    {
+      "week": 3,
+      "development": "In dieser Woche wird deine Eizelle befruchtet.Da Spermien bis zu fünf Tage in deinem Körper überleben können.",
+      "length": 0,
+      "weight": 0
+    },
+    {
+      "week": 4,
+      "development": "Die befruchtete Eizelle wandert in deine Gebärmutter und nistet sich ein.Auf dem Ultraschall kann man die Früchthöhle erkennen.Dein Baby ist jetzt so groß wie Mohnkerne(0,5 mm)",
+      "length": 0,
+      "weight": 0
+    },
+    {
+      "week": 5,
+      "development": "Das Neuralrohr, aus dem das Gehirn wächst, hat sich entwickelt.Seine Zellen teilen und vermehren sich.Dein Baby ist jetzt so groß wie eine Pistazie",
+      "length": 0.12,
+      "weight": 0
+    },
+    {
+      "week": 6,
+      "development": "Das Herz des Embryos beginnt zu schlagen.Der Kopf ist langsam zu erkennen.Die Nabelschnur ist mit der Plazenta verbunden.Dein Baby ist jetzt wie eine Heidelbeere",
+      "length": 0.4,
+      "weight": 0
+    },
+    {
+      "week": 7,
+      "development": "Die inneren Organe entwickeln sich.Dein Kind bewegt sich, schon leicht.Dein Baby ist jetzt so groß wie eine Erdnuss",
+      "length": 0.5,
+      "weight": 0
+    },
+    {
+      "week": 8,
+      "development": "Der Embryo hebt das Köpfchen.Die Wirbelsäule entwickelt sich.Dein Baby ist jetzt so groß wie eine Brombeere.",
+      "length": 1.5,
+      "weight": 0.25
+    },
+    {
+      "week": 9,
+      "development": "Dein Baby schlägt Purzelbäume in der Gebärmutter.Der Kiefer ist bereits entwickelt.Dein Baby ist jetzt so groß wie eine Kirsche",
+      "length": 2.3,
+      "weight": 2
+    },
+    {
+      "week": 10,
+      "development": "Der Embryo entwickelt sich nun zum Fötus.Dein Baby kann fühlen, ob Du Freude oder Trauer empfindest.Dein Baby ist jetzt so groß wie eine Wahlnuss",
+      "length": 2.8,
+      "weight": 5
+    },
+    {
+      "week": 11,
+      "development": "Das Herz des Babys beginnt schneller zu schlagen.Dein Baby nimmt menschliche Züge an.Dein Baby ist jetzt so groß wie eine Erdbeere.",
+      "length": 4.1,
+      "weight": 9
+    },
+    {
+      "week": 12,
+      "development": "Dein Baby kann am Finger nuckeln.Dein Baby beginnt mit kleineren Atemübungen.Dein baby ist jetzt so groß wie eine Lischi.",
+      "length": 5,
+      "weight": 14
+    },
+    {
+      "week": 13,
+      "development": "Dein Baby kann zwischen Hell und Dunkel unterscheiden.Du kannst herausfinden, ob es ein Mädchen oder ein Junge wird.Dein Baby ist jetzt so groß wie ein Pilz",
+      "length": 6,
+      "weight": 18
+    },
+    {
+      "week": 14,
+      "development": "Erste Haare sind zu erkennen.Dein Kind beginnt sich zu bewegen.Dein Babz ist jetzt so groß wie eine Zitrone",
+      "length": 8,
+      "weight": 40
+    },
+    {
+      "week": 15,
+      "development": "Das Herz deines Babys hat sich nun vollständig entwickelt.Dein Baby kann seinen Mund auf und zu machen.Dein Baby ist jetzt so groß wie ein Pfirsich",
+      "length": 9,
+      "weight": 50
+    },
+    {
+      "week": 16,
+      "development": "Alle Gelenke sind am Ihren Platz.Dein Baby bewegt eifrig die Arme und Beine und schwimmt in alle Richtungen.Dein Baby ist jetzt so groß wie ein Granatfel.",
+      "length": 11,
+      "weight": 100
+    },
+    {
+      "week": 17,
+      "development": "Das Skelett beginnt sich auszubilden.Das Gehör wird weiter geschärft.Dein Baby reagiert auf Geräusche.Dein Baby ist jetzt so groß wie eine Kartoffel.",
+      "length": 12,
+      "weight": 120
+    },
+    {
+      "week": 18,
+      "development": "Hände und Füße sind komplett entwickelt.Dein Baby kann schon nach der Nabelschnur greifen.Dein Baby ist jetzt so groß wie eine Paprika.",
+      "length": 14,
+      "weight": 150
+    },
+    {
+      "week": 19,
+      "development": "Die Geschlechtsorgane sind voll entwickelt.Die Gesichtszüge des Babys sind erkennbar.Dein Baby ist jetzt so groß wie ein Maiskolben.",
+      "length": 15,
+      "weight": 220
+    },
+    {
+      "week": 20,
+      "development": "Die Augen reagieren auf Lichteinfall.Dein Baby hört dich.Die Organentwicklung ist abgeschlossen.Dein Baby ist jetzt so groß wie eine Papaya",
+      "length": 25,
+      "weight": 300
+    },
+    {
+      "week": 21,
+      "development": "Dein Baby schmeckt, was du isst.Augenbrauen und Wimpern sind sichtbar.Die Mimik prägt sich aus.Dein Baby ist jetzt so groß wie ein Bund Spagel",
+      "length": 27,
+      "weight": 350
+    },
+    {
+      "week": 22,
+      "development": "Die Knospen der Milchzähne haben sich gebildet.Dein Baby kann den ersten Schluckauf bekommen.Dein Baby ist jetzt so groß wie eine Rebe Weintrauben.",
+      "length": 28,
+      "weight": 475
+    },
+    {
+      "week": 23,
+      "development": "Die ersten Erinnerungen werden abgespeichert.Die Nasenlöcher öffnen sich.Dein Baby ist jetzt so groß wie eine lange Banane",
+      "length": 30,
+      "weight": 580
+    },
+    {
+      "week": 24,
+      "development": "Die Geschmacksknospen sind entwickelt.Dein Baby mag jetzt süßes Essen.Dein Baby kann Geräusch differenzieren.Dein Baby ist jetzt so groß wie eine Aubergine.",
+      "length": 31,
+      "weight": 700
+    },
+    {
+      "week": 25,
+      "development": "Dein baby entwickelt einen Gleichtgewichtssinn.Es bewegt sich häufiger und stärker.Dein Baby ist jetzt so groß wie eine Zuchini.",
+      "length": 33,
+      "weight": 800
+    },
+    {
+      "week": 26,
+      "development": "Dein Baby öffnet zum ersten Mal seine Augen.Es trainiert seine Reflexe.Dein Baby ist jetzt so groß wie eine Gurke",
+      "length": 35,
+      "weight": 900
+    },
+    {
+      "week": 27,
+      "development": "Dein Baby beginnt zu träumen.Sein Gehirn bekommt eine Struktur.Dein Baby ist jetzt so groß wie eine Radieschenpflanzen.",
+      "length": 35,
+      "weight": 1000
+    },
+    {
+      "week": 28,
+      "development": "Das Immunsystem funktioniert eigenständig.Dein Baby kann schon Heil und Dunkel, sowie Farbe und Formen erkennen.Dein Baby ist jetzt so groß wie eine Blumenkohl.",
+      "length": 37,
+      "weight": 1100
+    },
+    {
+      "week": 29,
+      "development": "Die inneren Organe sind fast vollständig entwickelt.Gehirn und Nevernsystem deines Baby  diffirenzieren sich.Dein Baby ist jetzt so groß wie eine Karottenpflanze.",
+      "length": 39,
+      "weight": 1250
+    },
+    {
+      "week": 30,
+      "development": "Dein Baby kann Schmerzen empfinden.Die Lunge und Verdauungstrakt arbeiten eigenstädig.Dein Baby ist jetzt groß wie ein Romanasalat.",
+      "length": 40,
+      "weight": 1400
+    },
+    {
+      "week": 31,
+      "development": "Dein Baby bewegt sich weniger, da der Platz eng wird.Viele Babys nehmen schon die Geburtsposition ein.Dein Baby ist jetzt so groß wie ein Rettich.",
+      "length": 42,
+      "weight": 1600
+    },
+    {
+      "week": 32,
+      "development": "Dein Baby legt Fettreserven an.Das Kind tritt gegen dein Zwerchfell.Dein Baby ist jetzt so groß wie ein Fenchel",
+      "length": 43,
+      "weight": 1800
+    },
+    {
+      "week": 33,
+      "development": "Viele Babys rutschen in das Becken.Die Sinneswahrnehmungen sind vollständig entwickelt.Dein Baby ist jetzt wie eine Mangold.",
+      "length": 44,
+      "weight": 2000
+    },
+    {
+      "week": 34,
+      "development": "Dein Baby kann nun ohne Unterstützung außerhalb des Mutterleibes überleben.Dein Baby ist jetzt so groß wie eine kleine Melone.",
+      "length": 45,
+      "weight": 2250
+    },
+    {
+      "week": 35,
+      "development": "Dein Baby träumt intensiv.Es wird Zeit die Kliniktaschen zu packen.Dein Baby ist jetzt so groß wie ein Kopfsalat.",
+      "length": 46,
+      "weight": 2550
+    },
+    {
+      "week": 36,
+      "development": "Die kindliche Entwiklung ist vollkommen abgeschlossen.Die Bewegungen lassen nach.Dein Baby ist jetzt so groß wie eine Cantaloupemelone.",
+      "length": 47,
+      "weight": 2750
+    },
+    {
+      "week": 37,
+      "development": "Dein Kind ruht sich für Geburt aus.Die Käseschmiere löst sich.Dein Baby ist jetzt so groß wie eine Ananas.",
+      "length": 49,
+      "weight": 2950
+    },
+    {
+      "week": 38,
+      "development": "Schädel und Gehirn des Babys sind weiter gewachsen.Dein Baby ist startklar für die Geburt.Dein Baby ist jetzt so groß wie eine Honigmelone.",
+      "length": 50,
+      "weight": 3000
+    },
+    {
+      "week": 39,
+      "development": "Die Geburt kann jeden Moment losgehen.Dein Baby produziert viele Stresshormone, die ihm bei der Geburt helfen.Dein Baby ist jetzt so groß wie eine Wassermelone.",
+      "length": 51,
+      "weight": 3250
+    },
+    {
+      "week": 40,
+      "development": "Bald bis du Mama!Spaziergänge fördern die Wehe.Dein Baby ist jetzt groß wie ein kleiner Kürbis.",
+      "length": 52,
+      "weight": 3400
+    }
+  ]

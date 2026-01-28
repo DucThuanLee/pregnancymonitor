@@ -1,0 +1,591 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7152F2FE229FC57F00649A44 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71FA921A228D0EDB00D72028 /* AppDelegate.swift */; };
+		7152F308229FC5B600649A44 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 71FA921E228D0EDB00D72028 /* Main.storyboard */; };
+		7152F309229FC5B600649A44 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 71FA9224228D0EEE00D72028 /* Assets.xcassets */; };
+		7152F30A229FC5B600649A44 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 71FA9226228D0EEE00D72028 /* LaunchScreen.storyboard */; };
+		7152F30D229FC62A00649A44 /* MainMenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71FA921C228D0EDB00D72028 /* MainMenuViewController.swift */; };
+		7152F30E229FC62A00649A44 /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71FA9232228D4B3800D72028 /* BaseViewController.swift */; };
+		7152F30F229FC62A00649A44 /* PregnancySelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71FA9234228D4F0700D72028 /* PregnancySelectionViewController.swift */; };
+		7152F310229FC62A00649A44 /* PregnancyMainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D97222953CA2001544E2 /* PregnancyMainViewController.swift */; };
+		7152F311229FC62A00649A44 /* GynecologistInfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D97C22955900001544E2 /* GynecologistInfoViewController.swift */; };
+		7152F312229FC62A00649A44 /* BirthTermViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D97E22955921001544E2 /* BirthTermViewController.swift */; };
+		7152F313229FC62A00649A44 /* DevelopmentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D980229559B0001544E2 /* DevelopmentViewController.swift */; };
+		7152F314229FC62A00649A44 /* PregnancyCourseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D982229559D1001544E2 /* PregnancyCourseViewController.swift */; };
+		7152F315229FC62A00649A44 /* BirthViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D984229559E0001544E2 /* BirthViewController.swift */; };
+		7152F31A229FC63300649A44 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7152F267229BC41F00649A44 /* DatabaseManager.swift */; };
+		7152F31B229FC63300649A44 /* DbConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7152F269229BE05D00649A44 /* DbConstant.swift */; };
+		7152F31C229FC63900649A44 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D9862297C602001544E2 /* Utils.swift */; };
+		7152F31D229FC63900649A44 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7162D9882297D488001544E2 /* Constant.swift */; };
+		7152F31E229FC64000649A44 /* PregnancyCellTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71FA9237228E715C00D72028 /* PregnancyCellTableViewCell.swift */; };
+		7152F321229FC8B100649A44 /* PregnancyMonitor.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 7152F31F229FC8B100649A44 /* PregnancyMonitor.xcdatamodeld */; };
+		7152F322229FCBB300649A44 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7152F265229BA1C200649A44 /* Localizable.strings */; };
+		7170029322B1DC27000751AD /* BirthTermExtraInformation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7170029222B1DC27000751AD /* BirthTermExtraInformation.swift */; };
+		71FFC0D122AA59F5006E1525 /* TimeStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71FFC0D022AA59F5006E1525 /* TimeStatus.swift */; };
+		BB17F1B522EF528200CE0EE2 /* AppointmentTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB17F1B422EF528200CE0EE2 /* AppointmentTableViewCell.swift */; };
+		BB5341F2231971E800CCB2B8 /* emotional.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BB5341F1231971E800CCB2B8 /* emotional.mp3 */; };
+		BB721EBB231EC13600319A1D /* AudioPlayerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB721EBA231EC13600319A1D /* AudioPlayerManager.swift */; };
+		BB721EBD231EC84200319A1D /* SongTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB721EBC231EC84200319A1D /* SongTableViewCell.swift */; };
+		BB721EBF231ECD4B00319A1D /* Song.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB721EBE231ECD4B00319A1D /* Song.swift */; };
+		BB8F9931231A6E1500FBE7F7 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8F9930231A6E1500FBE7F7 /* NotificationManager.swift */; };
+		BB8F9935231A88BF00FBE7F7 /* StoryAuthorListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8F9934231A88BF00FBE7F7 /* StoryAuthorListViewController.swift */; };
+		BB8F9937231A8A9500FBE7F7 /* StoryTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8F9936231A8A9500FBE7F7 /* StoryTableViewCell.swift */; };
+		BB8F9939231AAA7300FBE7F7 /* Story.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8F9938231AAA7300FBE7F7 /* Story.swift */; };
+		BB95045F28CE6A7100883026 /* TimerData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB95045E28CE6A7100883026 /* TimerData.swift */; };
+		BB9E847C232010C400CB076C /* RepeatMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9E847B232010C400CB076C /* RepeatMode.swift */; };
+		BB9F172522EC3EE300F26B99 /* AppointmentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9F172422EC3EE300F26B99 /* AppointmentViewController.swift */; };
+		BB9F172722EC3F2200F26B99 /* StoryListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9F172622EC3F2200F26B99 /* StoryListViewController.swift */; };
+		BB9F172922EC3F3900F26B99 /* StoryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9F172822EC3F3900F26B99 /* StoryDetailViewController.swift */; };
+		BB9F172B22EC3F5600F26B99 /* MusicPlayerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9F172A22EC3F5600F26B99 /* MusicPlayerViewController.swift */; };
+		BBC689DA28CB2FD200091149 /* TimerDialogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBC689D928CB2FD200091149 /* TimerDialogViewController.swift */; };
+		BBC689DC28CB37D900091149 /* TimerDialog.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BBC689DB28CB37D900091149 /* TimerDialog.storyboard */; };
+		BBF95E8822CA688900AE34C6 /* assets in Resources */ = {isa = PBXBuildFile; fileRef = BBF95E8722CA688900AE34C6 /* assets */; };
+		BBF95E8B22CA700E00AE34C6 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BBF95E8A22CA700E00AE34C6 /* WebKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7152F265229BA1C200649A44 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		7152F267229BC41F00649A44 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		7152F269229BE05D00649A44 /* DbConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DbConstant.swift; sourceTree = "<group>"; };
+		7152F320229FC8B100649A44 /* PregnancyMonitor.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PregnancyMonitor.xcdatamodel; sourceTree = "<group>"; };
+		7162D97222953CA2001544E2 /* PregnancyMainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PregnancyMainViewController.swift; sourceTree = "<group>"; };
+		7162D97C22955900001544E2 /* GynecologistInfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GynecologistInfoViewController.swift; sourceTree = "<group>"; };
+		7162D97E22955921001544E2 /* BirthTermViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthTermViewController.swift; sourceTree = "<group>"; };
+		7162D980229559B0001544E2 /* DevelopmentViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevelopmentViewController.swift; sourceTree = "<group>"; };
+		7162D982229559D1001544E2 /* PregnancyCourseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PregnancyCourseViewController.swift; sourceTree = "<group>"; };
+		7162D984229559E0001544E2 /* BirthViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthViewController.swift; sourceTree = "<group>"; };
+		7162D9862297C602001544E2 /* Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utils.swift; sourceTree = "<group>"; };
+		7162D9882297D488001544E2 /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		7170029222B1DC27000751AD /* BirthTermExtraInformation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthTermExtraInformation.swift; sourceTree = "<group>"; };
+		71AD8EC02297F1820042C756 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		71FA9217228D0EDB00D72028 /* PregnancyMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PregnancyMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		71FA921A228D0EDB00D72028 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		71FA921C228D0EDB00D72028 /* MainMenuViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuViewController.swift; sourceTree = "<group>"; };
+		71FA9224228D0EEE00D72028 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		71FA9227228D0EEE00D72028 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		71FA9229228D0EEF00D72028 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		71FA9232228D4B3800D72028 /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewController.swift; sourceTree = "<group>"; };
+		71FA9234228D4F0700D72028 /* PregnancySelectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PregnancySelectionViewController.swift; sourceTree = "<group>"; };
+		71FA9237228E715C00D72028 /* PregnancyCellTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PregnancyCellTableViewCell.swift; sourceTree = "<group>"; };
+		71FFC0D022AA59F5006E1525 /* TimeStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeStatus.swift; sourceTree = "<group>"; };
+		BB17F1B422EF528200CE0EE2 /* AppointmentTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentTableViewCell.swift; sourceTree = "<group>"; };
+		BB5341F1231971E800CCB2B8 /* emotional.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = emotional.mp3; path = ../../PregnancyMonitor/app/src/main/res/raw/emotional.mp3; sourceTree = "<group>"; };
+		BB721EBA231EC13600319A1D /* AudioPlayerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerManager.swift; sourceTree = "<group>"; };
+		BB721EBC231EC84200319A1D /* SongTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongTableViewCell.swift; sourceTree = "<group>"; };
+		BB721EBE231ECD4B00319A1D /* Song.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Song.swift; sourceTree = "<group>"; };
+		BB8F9930231A6E1500FBE7F7 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		BB8F9934231A88BF00FBE7F7 /* StoryAuthorListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryAuthorListViewController.swift; sourceTree = "<group>"; };
+		BB8F9936231A8A9500FBE7F7 /* StoryTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryTableViewCell.swift; sourceTree = "<group>"; };
+		BB8F9938231AAA7300FBE7F7 /* Story.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Story.swift; sourceTree = "<group>"; };
+		BB95045E28CE6A7100883026 /* TimerData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerData.swift; sourceTree = "<group>"; };
+		BB9E847B232010C400CB076C /* RepeatMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepeatMode.swift; sourceTree = "<group>"; };
+		BB9F172422EC3EE300F26B99 /* AppointmentViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentViewController.swift; sourceTree = "<group>"; };
+		BB9F172622EC3F2200F26B99 /* StoryListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryListViewController.swift; sourceTree = "<group>"; };
+		BB9F172822EC3F3900F26B99 /* StoryDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryDetailViewController.swift; sourceTree = "<group>"; };
+		BB9F172A22EC3F5600F26B99 /* MusicPlayerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicPlayerViewController.swift; sourceTree = "<group>"; };
+		BBC689D928CB2FD200091149 /* TimerDialogViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerDialogViewController.swift; sourceTree = "<group>"; };
+		BBC689DB28CB37D900091149 /* TimerDialog.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = TimerDialog.storyboard; sourceTree = "<group>"; };
+		BBF95E8722CA688900AE34C6 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = assets; path = ../../PregnancyMonitor/app/src/main/assets; sourceTree = "<group>"; };
+		BBF95E8A22CA700E00AE34C6 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71FA9214228D0EDB00D72028 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBF95E8B22CA700E00AE34C6 /* WebKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7162D97422954B84001544E2 /* db */ = {
+			isa = PBXGroup;
+			children = (
+				7152F267229BC41F00649A44 /* DatabaseManager.swift */,
+				7152F269229BE05D00649A44 /* DbConstant.swift */,
+				7152F31F229FC8B100649A44 /* PregnancyMonitor.xcdatamodeld */,
+			);
+			path = db;
+			sourceTree = "<group>";
+		};
+		71FA920E228D0EDB00D72028 = {
+			isa = PBXGroup;
+			children = (
+				71FA9219228D0EDB00D72028 /* PregnancyMonitor */,
+				71FA9218228D0EDB00D72028 /* Products */,
+				BBF95E8922CA700D00AE34C6 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		71FA9218228D0EDB00D72028 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				71FA9217228D0EDB00D72028 /* PregnancyMonitor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		71FA9219228D0EDB00D72028 /* PregnancyMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				BB721EB9231EC11500319A1D /* audio */,
+				BB8F9933231A725A00FBE7F7 /* notification */,
+				BBF95E8722CA688900AE34C6 /* assets */,
+				71FA9230228D0F5900D72028 /* utility */,
+				7162D97422954B84001544E2 /* db */,
+				71FA9236228E712500D72028 /* tablecell */,
+				71FA9231228D0F6100D72028 /* viewcontroller */,
+				71FA922F228D0F4100D72028 /* model */,
+				71FA921A228D0EDB00D72028 /* AppDelegate.swift */,
+				71FA921E228D0EDB00D72028 /* Main.storyboard */,
+				71FA9224228D0EEE00D72028 /* Assets.xcassets */,
+				71FA9226228D0EEE00D72028 /* LaunchScreen.storyboard */,
+				71FA9229228D0EEF00D72028 /* Info.plist */,
+				7152F265229BA1C200649A44 /* Localizable.strings */,
+				BB5341F1231971E800CCB2B8 /* emotional.mp3 */,
+				BBC689DB28CB37D900091149 /* TimerDialog.storyboard */,
+			);
+			path = PregnancyMonitor;
+			sourceTree = "<group>";
+		};
+		71FA922F228D0F4100D72028 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				71FFC0D022AA59F5006E1525 /* TimeStatus.swift */,
+				7170029222B1DC27000751AD /* BirthTermExtraInformation.swift */,
+				BB8F9938231AAA7300FBE7F7 /* Story.swift */,
+				BB721EBE231ECD4B00319A1D /* Song.swift */,
+				BB9E847B232010C400CB076C /* RepeatMode.swift */,
+				BB95045E28CE6A7100883026 /* TimerData.swift */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
+		71FA9230228D0F5900D72028 /* utility */ = {
+			isa = PBXGroup;
+			children = (
+				7162D9862297C602001544E2 /* Utils.swift */,
+				7162D9882297D488001544E2 /* Constant.swift */,
+			);
+			path = utility;
+			sourceTree = "<group>";
+		};
+		71FA9231228D0F6100D72028 /* viewcontroller */ = {
+			isa = PBXGroup;
+			children = (
+				BBC689D828CB2FAE00091149 /* dialogs */,
+				71FA921C228D0EDB00D72028 /* MainMenuViewController.swift */,
+				71FA9232228D4B3800D72028 /* BaseViewController.swift */,
+				71FA9234228D4F0700D72028 /* PregnancySelectionViewController.swift */,
+				7162D97222953CA2001544E2 /* PregnancyMainViewController.swift */,
+				7162D97C22955900001544E2 /* GynecologistInfoViewController.swift */,
+				7162D97E22955921001544E2 /* BirthTermViewController.swift */,
+				7162D980229559B0001544E2 /* DevelopmentViewController.swift */,
+				7162D982229559D1001544E2 /* PregnancyCourseViewController.swift */,
+				7162D984229559E0001544E2 /* BirthViewController.swift */,
+				BB9F172422EC3EE300F26B99 /* AppointmentViewController.swift */,
+				BB9F172622EC3F2200F26B99 /* StoryListViewController.swift */,
+				BB9F172822EC3F3900F26B99 /* StoryDetailViewController.swift */,
+				BB9F172A22EC3F5600F26B99 /* MusicPlayerViewController.swift */,
+				BB8F9934231A88BF00FBE7F7 /* StoryAuthorListViewController.swift */,
+			);
+			path = viewcontroller;
+			sourceTree = "<group>";
+		};
+		71FA9236228E712500D72028 /* tablecell */ = {
+			isa = PBXGroup;
+			children = (
+				71FA9237228E715C00D72028 /* PregnancyCellTableViewCell.swift */,
+				BB17F1B422EF528200CE0EE2 /* AppointmentTableViewCell.swift */,
+				BB8F9936231A8A9500FBE7F7 /* StoryTableViewCell.swift */,
+				BB721EBC231EC84200319A1D /* SongTableViewCell.swift */,
+			);
+			path = tablecell;
+			sourceTree = "<group>";
+		};
+		BB721EB9231EC11500319A1D /* audio */ = {
+			isa = PBXGroup;
+			children = (
+				BB721EBA231EC13600319A1D /* AudioPlayerManager.swift */,
+			);
+			path = audio;
+			sourceTree = "<group>";
+		};
+		BB8F9933231A725A00FBE7F7 /* notification */ = {
+			isa = PBXGroup;
+			children = (
+				BB8F9930231A6E1500FBE7F7 /* NotificationManager.swift */,
+			);
+			path = notification;
+			sourceTree = "<group>";
+		};
+		BBC689D828CB2FAE00091149 /* dialogs */ = {
+			isa = PBXGroup;
+			children = (
+				BBC689D928CB2FD200091149 /* TimerDialogViewController.swift */,
+			);
+			path = dialogs;
+			sourceTree = "<group>";
+		};
+		BBF95E8922CA700D00AE34C6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BBF95E8A22CA700E00AE34C6 /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		71FA9216228D0EDB00D72028 /* PregnancyMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71FA922C228D0EEF00D72028 /* Build configuration list for PBXNativeTarget "PregnancyMonitor" */;
+			buildPhases = (
+				71FA9214228D0EDB00D72028 /* Frameworks */,
+				7152F29F229FBBE300649A44 /* Resources */,
+				7152F2A0229FBBE800649A44 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PregnancyMonitor;
+			productName = PregnancyMonitor;
+			productReference = 71FA9217228D0EDB00D72028 /* PregnancyMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		71FA920F228D0EDB00D72028 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1020;
+				LastUpgradeCheck = 1400;
+				ORGANIZATIONNAME = THFamily;
+				TargetAttributes = {
+					71FA9216228D0EDB00D72028 = {
+						CreatedOnToolsVersion = 10.2.1;
+						SystemCapabilities = {
+							com.apple.BackgroundModes = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 71FA9212228D0EDB00D72028 /* Build configuration list for PBXProject "PregnancyMonitor" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 71FA920E228D0EDB00D72028;
+			productRefGroup = 71FA9218228D0EDB00D72028 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71FA9216228D0EDB00D72028 /* PregnancyMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7152F29F229FBBE300649A44 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB5341F2231971E800CCB2B8 /* emotional.mp3 in Resources */,
+				BBF95E8822CA688900AE34C6 /* assets in Resources */,
+				7152F308229FC5B600649A44 /* Main.storyboard in Resources */,
+				7152F322229FCBB300649A44 /* Localizable.strings in Resources */,
+				7152F309229FC5B600649A44 /* Assets.xcassets in Resources */,
+				7152F30A229FC5B600649A44 /* LaunchScreen.storyboard in Resources */,
+				BBC689DC28CB37D900091149 /* TimerDialog.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7152F2A0229FBBE800649A44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7152F31E229FC64000649A44 /* PregnancyCellTableViewCell.swift in Sources */,
+				71FFC0D122AA59F5006E1525 /* TimeStatus.swift in Sources */,
+				7152F31C229FC63900649A44 /* Utils.swift in Sources */,
+				7170029322B1DC27000751AD /* BirthTermExtraInformation.swift in Sources */,
+				BB9F172722EC3F2200F26B99 /* StoryListViewController.swift in Sources */,
+				BB721EBB231EC13600319A1D /* AudioPlayerManager.swift in Sources */,
+				7152F31D229FC63900649A44 /* Constant.swift in Sources */,
+				BB8F9931231A6E1500FBE7F7 /* NotificationManager.swift in Sources */,
+				BB95045F28CE6A7100883026 /* TimerData.swift in Sources */,
+				BB9E847C232010C400CB076C /* RepeatMode.swift in Sources */,
+				7152F31A229FC63300649A44 /* DatabaseManager.swift in Sources */,
+				BBC689DA28CB2FD200091149 /* TimerDialogViewController.swift in Sources */,
+				BB17F1B522EF528200CE0EE2 /* AppointmentTableViewCell.swift in Sources */,
+				BB8F9937231A8A9500FBE7F7 /* StoryTableViewCell.swift in Sources */,
+				BB9F172522EC3EE300F26B99 /* AppointmentViewController.swift in Sources */,
+				7152F321229FC8B100649A44 /* PregnancyMonitor.xcdatamodeld in Sources */,
+				BB9F172B22EC3F5600F26B99 /* MusicPlayerViewController.swift in Sources */,
+				BB721EBD231EC84200319A1D /* SongTableViewCell.swift in Sources */,
+				7152F31B229FC63300649A44 /* DbConstant.swift in Sources */,
+				7152F30D229FC62A00649A44 /* MainMenuViewController.swift in Sources */,
+				BB8F9935231A88BF00FBE7F7 /* StoryAuthorListViewController.swift in Sources */,
+				7152F30E229FC62A00649A44 /* BaseViewController.swift in Sources */,
+				7152F30F229FC62A00649A44 /* PregnancySelectionViewController.swift in Sources */,
+				7152F310229FC62A00649A44 /* PregnancyMainViewController.swift in Sources */,
+				7152F311229FC62A00649A44 /* GynecologistInfoViewController.swift in Sources */,
+				7152F312229FC62A00649A44 /* BirthTermViewController.swift in Sources */,
+				BB9F172922EC3F3900F26B99 /* StoryDetailViewController.swift in Sources */,
+				BB721EBF231ECD4B00319A1D /* Song.swift in Sources */,
+				7152F313229FC62A00649A44 /* DevelopmentViewController.swift in Sources */,
+				7152F314229FC62A00649A44 /* PregnancyCourseViewController.swift in Sources */,
+				7152F315229FC62A00649A44 /* BirthViewController.swift in Sources */,
+				7152F2FE229FC57F00649A44 /* AppDelegate.swift in Sources */,
+				BB8F9939231AAA7300FBE7F7 /* Story.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		71FA921E228D0EDB00D72028 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				71AD8EC02297F1820042C756 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		71FA9226228D0EEE00D72028 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				71FA9227228D0EEE00D72028 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		71FA922A228D0EEF00D72028 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		71FA922B228D0EEF00D72028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		71FA922D228D0EEF00D72028 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N7MR827H2J;
+				INFOPLIST_FILE = PregnancyMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.thfamily18.PregnancyMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		71FA922E228D0EEF00D72028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N7MR827H2J;
+				INFOPLIST_FILE = PregnancyMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.thfamily18.PregnancyMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		71FA9212228D0EDB00D72028 /* Build configuration list for PBXProject "PregnancyMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71FA922A228D0EEF00D72028 /* Debug */,
+				71FA922B228D0EEF00D72028 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71FA922C228D0EEF00D72028 /* Build configuration list for PBXNativeTarget "PregnancyMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71FA922D228D0EEF00D72028 /* Debug */,
+				71FA922E228D0EEF00D72028 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		7152F31F229FC8B100649A44 /* PregnancyMonitor.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				7152F320229FC8B100649A44 /* PregnancyMonitor.xcdatamodel */,
+			);
+			currentVersion = 7152F320229FC8B100649A44 /* PregnancyMonitor.xcdatamodel */;
+			path = PregnancyMonitor.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 71FA920F228D0EDB00D72028 /* Project object */;
+}

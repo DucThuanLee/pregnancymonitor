@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+        <variable
+            name="onClickListener"
+            type="android.view.View.OnClickListener"/>
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:layout_margin="@dimen/margin_padding_normal_double">
+                <Button
+                    style="@style/ButtonMenu"
+                    android:id="@+id/btnGynecologist"
+                    android:text="@string/function_gynecologist"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}" />
+                <Button
+                    style="@style/ButtonMenu"
+                    android:id="@+id/btnBirthTerm"
+                    android:text="@string/function_birth_term"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}"/>
+                <Button
+                    style="@style/ButtonMenu"
+                    android:id="@+id/btnDevelopment"
+                    android:text="@string/function_development"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}"/>
+                <Button
+                    style="@style/ButtonMenu"
+                    android:id="@+id/btnPregnancyCourse"
+                    android:text="@string/function_pregnancy_course"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}"/>
+                <Button
+                    style="@style/ButtonMenu"
+                    android:id="@+id/btnAppointment"
+                    android:text="@string/function_appointment"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}"/>
+                <Button
+                    style="@style/ButtonMenu"
+                    android:id="@+id/btnBirth"
+                    android:text="@string/function_birth"
+                    android:onClick="@{(v) -> onClickListener.onClick(v)}"/>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <include layout="@layout/admod_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/includeBanner"/>
+    </LinearLayout>
+
+</layout>
+
+

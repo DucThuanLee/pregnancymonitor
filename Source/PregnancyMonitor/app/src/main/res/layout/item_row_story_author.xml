@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+        <variable
+            name="onItemClick"
+            type="com.thfamily18.pregnancymonitor.ui.adapters.StoryAuthorAdapter.OnStoryAuthorItemClickListener"/>
+
+        <variable
+            name="author"
+            type="String" />
+
+        <variable
+            name="position"
+            type="Integer" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/llRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:onClick="@{() -> onItemClick.onStoryAuthorClick(author, position)}"
+        android:padding="@dimen/margin_padding_normal_double"
+        android:foreground="?android:attr/selectableItemBackground">
+
+        <TextView
+            android:id="@+id/tvLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/font_size_txt_common"
+            android:text="@{author}"/>
+    </LinearLayout>
+</layout>

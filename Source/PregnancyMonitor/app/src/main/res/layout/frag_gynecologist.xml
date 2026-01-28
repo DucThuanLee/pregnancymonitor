@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable
+            name="gynecologist"
+            type="com.thfamily18.pregnancymonitor.data.db.entities.Gynecologist"/>
+        <variable
+            name="onClickListener"
+            type="android.view.View.OnClickListener"/>
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_margin="@dimen/margin_padding_normal_double"
+            android:layout_above="@id/includeBanner">
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="@dimen/margin_padding_normal">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/margin_padding_normal">
+                    <TextView
+                        android:id="@+id/tvName"
+                        style="@style/TextViewCommonBold"
+                        android:text="@string/txt_name" />
+                    <EditText
+                        android:id="@+id/edtName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:text="@{gynecologist.name}"
+                        app:selection="@{gynecologist.name}"
+                        android:padding="@dimen/margin_padding_normal"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/font_size_txt_value_gynecologist"
+                        android:imeOptions="actionNext"
+                        android:inputType="text" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="@dimen/margin_padding_normal"
+                android:layout_marginTop="@dimen/margin_padding_normal">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/margin_padding_normal">
+                    <TextView
+                        android:id="@+id/tvAddress"
+                        style="@style/TextViewCommonBold"
+                        android:text="@string/txt_address" />
+                    <EditText
+                        android:id="@+id/edtAddress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="3"
+                        android:ellipsize="end"
+                        android:text="@{gynecologist.address}"
+                        android:padding="@dimen/margin_padding_normal"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/font_size_txt_value_gynecologist"
+                        android:imeOptions="actionDone"
+                        android:inputType="text"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <Button
+                style="@style/ButtonNormal"
+                android:id="@+id/btnSave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_save"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/margin_padding_normal_double"
+                android:padding="@dimen/margin_padding_normal"
+                android:onClick="@{(v) -> onClickListener.onClick(v)}"/>
+        </LinearLayout>
+
+        <include layout="@layout/admod_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/includeBanner"
+            android:layout_gravity="bottom"
+            android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+
+</layout>
+

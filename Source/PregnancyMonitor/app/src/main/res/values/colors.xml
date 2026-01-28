@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+ <!--   <color name="colorPrimary">#86aad9</color>
+    <color name="colorPrimaryDark">#7e98ba</color>
+    <color name="colorAccent">#D81B60</color>
+
+    <color name="colorBgCommon">#e6f2ff</color>-->
+
+    <color name="colorPrimary">#FFDD8CA6</color><!--709af8-->
+    <color name="colorPrimaryDark">#993f6c</color> <!--4d7dd8-->
+    <color name="colorAccent">#FFDD8CA6</color>
+
+    <color name="colorBgCommon">#ffe1f0</color> <!--d1e0ff-->
+
+    <color name="colorBgMenuPregnancy">#FFC3DFA1</color>
+    <color name="colorBgMenuMusic">#FFE2ADBF</color>
+    <color name="colorBgMenuStory">#FF92B8D6</color>
+    <color name="colorBgMusicPlayer">#BDC9EB</color>
+    <color name="colorBgPlayer">#FFB3C9F8</color>
+</resources>

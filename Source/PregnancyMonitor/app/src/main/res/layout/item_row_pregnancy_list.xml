@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+        <import type="android.view.View" />
+
+        <variable
+            name="onItemClick"
+            type="com.thfamily18.pregnancymonitor.ui.adapters.PregnancyAdapter.OnItemClickListener"/>
+
+        <variable
+            name="pregnancy"
+            type="com.thfamily18.pregnancymonitor.data.db.entities.Pregnancy"/>
+
+    </data>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnPregnancyName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/margin_padding_normal_half"
+            android:layout_marginEnd="@dimen/margin_padding_normal_half"
+            android:layout_marginBottom="@dimen/margin_padding_normal"
+            android:padding="@dimen/margin_padding_normal_half"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:onClick="@{() -> onItemClick.onPregnancyClick(pregnancy)}"
+            android:onLongClick="@{() -> onItemClick.onPregnancyLongClick(pregnancy)}"
+            android:text="@{pregnancy.name}"
+            style="@style/ButtonNormal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/llShowOptions"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/llShowOptions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:customVisibility="@{pregnancy.isShowBtnOptions}"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btnPregnancyName"
+            android:orientation="horizontal"
+            android:layout_margin="@dimen/margin_padding_normal_half">
+            <ImageButton
+                android:id="@+id/ibEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/app_name"
+                app:srcCompat="@drawable/ic_edit_black_24dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:onClick="@{() -> onItemClick.onEditClick(pregnancy)}"
+                android:layout_marginEnd="@dimen/margin_padding_normal_half"/>
+
+            <ImageButton
+                android:id="@+id/ibDelete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/app_name"
+                app:srcCompat="@drawable/ic_delete_black_24dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:onClick="@{() -> onItemClick.onDeleteClick(pregnancy)}" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

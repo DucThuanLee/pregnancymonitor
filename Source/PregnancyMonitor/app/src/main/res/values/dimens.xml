@@ -1,0 +1,51 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="height_top_bar">90dp</dimen>
+    <!--common-->
+    <dimen name="size_title_bar">30sp</dimen>
+    <dimen name="font_size_btn_common">18sp</dimen>
+    <dimen name="font_size_txt_common">24sp</dimen>
+    <dimen name="margin_padding_normal">8dp</dimen>
+    <dimen name="margin_padding_normal_double">16dp</dimen>
+    <dimen name="margin_padding_normal_half">4dp</dimen>
+    <dimen name="corner_btn_general">12dp</dimen>
+    <!--common-->
+
+    <!--Main menu screen-->
+    <dimen name="height_btn_main_menu">90dp</dimen>
+    <!--Main menu screen-->
+
+    <!--Gynecologist screen-->
+    <dimen name="font_size_txt_value_gynecologist">20sp</dimen>
+    <!--Gynecologist screen-->
+
+    <!--Birth term screen-->
+    <dimen name="font_size_txt_calculate_birth_term">20sp</dimen>
+    <dimen name="font_size_txt_last_period">18sp</dimen>
+    <dimen name="font_size_text_title_inside_information">16sp</dimen>
+    <dimen name="font_size_text_value_inside_information">16sp</dimen>
+    <!--Birth term screen-->
+
+    <!--Development screen-->
+    <dimen name="font_size_txt_content">18sp</dimen>
+    <dimen name="margin_top_development_content">32dp</dimen>
+    <!--Development screen-->
+
+    <!--Appointment screen-->
+    <dimen name="font_size_txt_table_header">28sp</dimen>
+    <!--Appointment screen-->
+
+    <!--Story screen-->
+    <dimen name="font_size_story_txt_title">24sp</dimen>
+    <dimen name="font_size_story_txt_content">20sp</dimen>
+    <dimen name="font_size_story_txt_quote">22sp</dimen>
+    <!--Story screen-->
+
+    <!--Music screen-->
+    <dimen name="item_row_song_image_width_height">60dp</dimen>
+    <dimen name="item_row_song_font_size_txt_title">24sp</dimen>
+    <dimen name="item_row_song_font_size_txt_artist">18sp</dimen>
+    <!--music notification-->
+    <dimen name="item_row_song_image_width_height_notification">40dp</dimen>
+    <!--Music screen-->
+</resources>
